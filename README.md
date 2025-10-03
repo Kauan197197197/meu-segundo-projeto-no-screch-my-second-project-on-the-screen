@@ -1,2 +1,2 @@
 # meu-segundo-projeto-no-screch-my-second-project-on-the-screen
-Square Hopper é um jogo endless runner no Scratch, onde o jogador controla um quadrado que salta obstáculos. Desenvolvido por Kauan  /  Square Hopper is an endless runner game in Scratch, where the player controls a square that jumps over obstacles. Developed by Kauan.
+Square Hopper é um jogo endless runner no Scratch, onde o jogador controla um quadrado que salta obstáculos Clique no link para acessar o meu projeto https://scratch.mit.edu/projects/1214592101/.  Desenvolvido por Kauan  /  Square Hopper is an endless runner game in Scratch, where the player controls a square that jumps over obstacles Click on the link to access my project https://scratch.mit.edu/projects/1214592101/. Developed by Kauan.
